@@ -27,10 +27,6 @@ rtp://233.50.200.101:5140
 #EXTINF:-1 tvg-id="CCTV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4.png" group-title="浙江电信",CCTV4
 rtp://233.50.202.38:5140
 #EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="浙江电信",CCTV5
-rtp://233.50.201.108:5140
-#EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="浙江电信",CCTV5
-rtp://233.50.201.193:5140
-#EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="浙江电信",CCTV5
 rtp://233.50.201.197:5140
 #EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="浙江电信",CCTV5
 rtp://233.50.201.195:5140
