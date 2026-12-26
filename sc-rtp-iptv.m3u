@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml.gz" tvg-shift="0"
 #EXTINF:-1 tvg-id="CCTV4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4K.png" group-title="4K",CCTV4K
-rtp://239.94.0.20:5140?fcc=182.138.3.103:15970&fcc-type=telecom
+rtp://239.94.0.20:5140?fcc=182.139.234.40:8027
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卫视4K.png" group-title="4K",北京卫视4K
 rtp://239.94.0.112:5140?fcc=182.139.234.40:8027
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方卫视4K.png" group-title="4K",东方卫视4K
