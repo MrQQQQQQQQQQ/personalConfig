@@ -97,8 +97,6 @@ rtp://233.50.200.120:5140
 #EXTINF:-1 tvg-id="游戏风云" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/游戏风云.png" group-title="浙江电信",游戏风云
 rtp://233.50.200.14:5140
 #EXTINF:-1 tvg-id="茶频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/茶频道.png" group-title="浙江电信",茶频道
-rtp://233.50.201.188:5140
-#EXTINF:-1 tvg-id="茶频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/茶频道.png" group-title="浙江电信",茶频道
 rtp://233.50.200.124:5140
 #EXTINF:-1 tvg-id="金色学堂" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金色学堂.png" group-title="浙江电信",金色学堂
 rtp://233.50.200.122:5140
@@ -120,11 +118,11 @@ rtp://233.50.200.248:5140
 rtp://233.50.200.148:5140
 #EXTINF:-1 tvg-id="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/动漫秀场.png" group-title="浙江电信",动漫秀场
 rtp://233.50.200.12:5140
-#EXTINF:-1 tvg-id="CCTV16 4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="浙江电信",CCTV16 4K
+#EXTINF:-1 tvg-id="CCTV16 4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="浙江电信",CCTV16
 rtp://233.50.201.192:5140
-#EXTINF:-1 tvg-id="CCTV16 4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="浙江电信",CCTV16 4K
+#EXTINF:-1 tvg-id="CCTV16 4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="浙江电信",CCTV16
 rtp://233.50.200.112:5140
-#EXTINF:-1 tvg-id="CCTV16 4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="浙江电信",CCTV16 4K
+#EXTINF:-1 tvg-id="CCTV16 4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="浙江电信",CCTV16
 rtp://233.50.201.63:5140
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京卫视4K.png" group-title="浙江电信",北京卫视4K
 rtp://233.50.202.100:5140
@@ -148,8 +146,6 @@ rtp://233.50.200.182:5140
 rtp://233.50.200.183:5140
 #EXTINF:-1 tvg-id="百事通电影4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/百事通电影4K.png" group-title="浙江电信",百事通电影4K
 rtp://233.50.200.185:5140
-#EXTINF:-1 tvg-id="CCTV4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4K.png" group-title="浙江电信",CCTV4K
-rtp://233.50.201.226:5140
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/浙江卫视4K.png" group-title="浙江电信",浙江卫视4K
 rtp://233.50.202.104:5140
 #EXTINF:-1 tvg-id="欢笑剧场4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/欢笑剧场4K.png" group-title="浙江电信",欢笑剧场4K
@@ -234,10 +230,6 @@ rtp://233.50.200.173:5140
 rtp://233.50.201.103:5140
 #EXTINF:-1 tvg-id="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南卫视.png" group-title="浙江电信",湖南卫视
 rtp://233.50.200.190:5140
-#EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视.png" group-title="浙江电信",广东卫视
-rtp://233.50.200.126:5140
-#EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视.png" group-title="浙江电信",广东卫视
-rtp://233.50.200.149:5140
 #EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视.png" group-title="浙江电信",广东卫视
 rtp://233.50.201.102:5140
 #EXTINF:-1 tvg-id="河南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南卫视.png" group-title="浙江电信",河南卫视
